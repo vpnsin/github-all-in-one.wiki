@@ -1,7 +1,7 @@
 # Index
 
 - [api-documentation](api-documentation)
-  - **📄 API Documentation (If applicable)**
+  - **📄 API Documentation**
 - [architecture-overview](architecture-overview)
   - **📚 Architecture Overview**
 - [components-library](components-library)
