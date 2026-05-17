@@ -1,6 +1,6 @@
 # 📚 Documentation
 
-- [api-documentation-if-applicable](api-documentation-if-applicable)
+- [api-documentation](api-documentation)
   - **📄 API Documentation (If applicable)**
 - [architecture-overview](architecture-overview)
   - **📚 Architecture Overview**
