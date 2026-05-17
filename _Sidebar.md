@@ -1,4 +1,4 @@
-# 📚 Documentation
+# Index
 
 - [api-documentation](api-documentation)
   - **📄 API Documentation (If applicable)**
