@@ -1,5 +1,7 @@
 # Index
 
+- [home](home)
+  - **🏠 Home**
 - [api-documentation](api-documentation)
   - **📄 API Documentation**
 - [architecture-overview](architecture-overview)
@@ -12,8 +14,6 @@
   - **🚀 Deployment Guide**
 - [devops-workflows](devops-workflows)
   - **🛠️ DevOps & Workflows**
-- [home](home)
-  - **🏠 Home**
 - [roadmap](roadmap)
   - **🗺️ Roadmap**
 - [testing-guide](testing-guide)
